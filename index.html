@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Warkop Gasskeun</title>
+
+<style>
+:root{
+  --bg:#120a05;
+  --bg-soft:#1f140c;
+  --coffee:#c49a6c;
+  --text:#f5eee6;
+  --muted:#d8c3a5;
+}
+
+*{
+  box-sizing:border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body{
+  margin:0;
+  font-family:'Segoe UI',Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+/* HERO */
+.hero{
+  min-height:100svh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:24px;
+  background:
+    linear-gradient(rgba(18,10,5,.88),rgba(18,10,5,.95)),
+    url("https://images.unsplash.com/photo-1509042239860-f550ce710b93") center/cover no-repeat;
+}
+
+.hero h1{
+  font-size:clamp(28px,8vw,48px);
+  color:var(--coffee);
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:clamp(14px,4vw,18px);
+  color:var(--muted);
+  margin-bottom:26px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 32px;
+  border-radius:999px;
+  font-weight:700;
+  font-size:15px;
+  text-decoration:none;
+  background:var(--coffee);
+  color:#1a120b;
+}
+
+/* SECTION */
+section{
+  padding:64px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:36px;
+}
+
+.section-title h2{
+  color:var(--coffee);
+  font-size:clamp(22px,6vw,32px);
+  margin-bottom:6px;
+}
+
+.section-title span{
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* FEATURES */
+.features{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:18px;
+}
+
+.feature{
+  background:var(--bg-soft);
+  padding:22px;
+  border-radius:16px;
+  text-align:center;
+}
+
+/* MENU (VERSI AWAL) */
+.menu{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:18px;
+}
+
+.menu-card{
+  background:var(--bg-soft);
+  padding:24px;
+  border-radius:18px;
+}
+
+.menu-card h3{
+  color:var(--coffee);
+  margin-top:0;
+}
+
+/* CENTER */
+.center{
+  text-align:center;
+}
+
+/* MUSIC CONTROL */
+.music-control{
+  position:fixed;
+  bottom:16px;
+  right:16px;
+  display:flex;
+  gap:8px;
+  z-index:999;
+}
+
+.music-control button{
+  background:var(--coffee);
+  color:#1a120b;
+  border:none;
+  padding:14px;
+  border-radius:50%;
+  font-size:16px;
+  min-width:48px;
+  min-height:48px;
+  cursor:pointer;
+  box-shadow:0 8px 20px rgba(0,0,0,.45);
+}
+
+/* FOOTER */
+footer{
+  background:#0b0603;
+  padding:24px;
+  text-align:center;
+  color:#bfa88a;
+  font-size:13px;
+}
+
+/* TABLET */
+@media(min-width:768px){
+  section{padding:80px 40px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>☕ Warkop Gasskeun</h1>
+    <p>Ngopi Santai, Gasskeun Obrolannya!</p>
+
+    <!-- LINK MAPS SUDAH DIGANTI -->
+    <a
+      href="https://maps.app.goo.gl/hF4AKCc29VZixUV89"
+      target="_blank"
+      class="btn"
+    >
+      Lihat Lokasi
+    </a>
+  </div>
+</div>
+
+<!-- KENAPA -->
+<section>
+  <div class="section-title">
+    <h2>Kenapa Warkop Gasskeun?</h2>
+    <span>Tempat nongkrong nyaman & bersahabat</span>
+  </div>
+
+  <div class="features">
+    <div class="feature">☕ Kopi mantap & harga bersahabat</div>
+    <div class="feature">🍜 Menu lengkap & beragam</div>
+    <div class="feature">📶 WiFi kencang</div>
+    <div class="feature">🪑 Nyaman buat nongkrong lama</div>
+  </div>
+</section>
+
+<!-- MENU ANDALAN (AWAL) -->
+<section>
+  <div class="section-title">
+    <h2>Menu Andalan</h2>
+    <span>Favorit pelanggan</span>
+  </div>
+
+  <div class="menu">
+    <div class="menu-card">
+      <h3>Minuman</h3>
+      Beragam Kopi-kopian<br>
+      All Nutrisari<br>
+      Teh Tarik Buatan Sendiri<br>
+      Teh Cold / Hot<br>
+      DLL
+    </div>
+
+    <div class="menu-card">
+      <h3>Makanan</h3>
+      Indomie Goreng / Kuah<br>
+      Roti Bakar<br>
+      Aneka Gorengan<br>
+      Mie Nyemek<br>
+      Mie Bangladesh<br>
+      Beragam Nasi-nasian<br>
+      DLL
+    </div>
+  </div>
+</section>
+
+<!-- JAM -->
+<section class="center">
+  <div class="section-title">
+    <h2>Jam Operasional</h2>
+  </div>
+  Setiap Hari<br>
+  <b>16.00 – 02.00 WIB</b>
+</section>
+
+<!-- KONTAK -->
+<section class="center">
+  <div class="section-title">
+    <h2>Kontak & Sosial Media</h2>
+  </div>
+
+  WhatsApp: 0895-0984-1487<br>
+  Jakarta Timur<br><br>
+
+  Instagram:
+  <a href="https://www.instagram.com/warkop_gaskeun" style="color:var(--coffee)">
+    @warkop_gaskeun
+  </a><br>
+
+  TikTok:
+  <a href="https://www.tiktok.com/@warkop_gasskeun" style="color:var(--coffee)">
+    @warkop_gasskeun
+  </a>
+</section>
+
+<footer>
+  © 2025–2026 Warkop Gaskeun • Gasskeun ngopinya!
+</footer>
+
+<!-- MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="musik.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music-control">
+  <button onclick="volDown()">➖</button>
+  <button onclick="toggleMusic()">▶️</button>
+  <button onclick="volUp()">➕</button>
+</div>
+
+<script>
+const music = document.getElementById("bgMusic");
+let playing = false;
+music.volume = 0.3;
+
+function toggleMusic(){
+  if(!playing){
+    music.play().catch(()=>{});
+    playing = true;
+  }else{
+    music.pause();
+    playing = false;
+  }
+}
+
+function volUp(){
+  music.volume = Math.min(1, music.volume + 0.1);
+}
+
+function volDown(){
+  music.volume = Math.max(0, music.volume - 0.1);
+}
+</script>
+
+</body>
+</html>
